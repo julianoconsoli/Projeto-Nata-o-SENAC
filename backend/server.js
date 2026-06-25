@@ -32,7 +32,7 @@ db.connect((erro) => {
     ativo INT NOT NULL
     );
     `;
-    db.query(criarTableSQL, (erroTabela) =>  {
+    db.query(criarTabelaSQL, (erroTabela) =>  {
         if (erroTabela) {
             console.log("Erro de verificação ou criação da tabela", erroTabela);
         } else {
